@@ -1,14 +1,3 @@
 {
-  "accounts": [
-    {
-      "id": "3d3fa068-4171-4e30-b6eb-5c7b86e1b13d",
-      "name": "qqw",
-      "smtp_host": "smtp.qq.com",
-      "smtp_port": 465,
-      "smtp_ssl": true,
-      "smtp_user": "2329703580@qq.com",
-      "smtp_auth_code": "grfmsbbilalodhig",
-      "from_name": "111"
-    }
-  ]
+  "accounts": []
 }
