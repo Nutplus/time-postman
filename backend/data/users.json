@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "id": "568f3c0d-ab59-4336-a2e7-56f2fd3c4298",
+      "username": "admin",
+      "password_hash": "$2b$12$41RzafnlbY.kZVHlpPWyr.l3aa9hXDPt/dcCNIWTqgO8P.J4WfnXi"
+    }
+  ]
+}

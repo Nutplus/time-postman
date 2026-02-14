@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Build outputs
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test files
+tests/
+.pytest_cache/
+
+# Uploads (user data)
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# Screenshots temp files
+screenshots/01_login_page.png
+screenshots/02_after_login.png
+screenshots/03_send_email_page.png
+screenshots/04_form_filled.png
+screenshots/05_after_send.png
+screenshots/after_fill.png
+screenshots/before_fill.png
+screenshots/error.png
+screenshots/error_screenshot.png
+
+# Zip files
+*.zip

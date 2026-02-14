@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "id": "4b5aed76-658d-4392-9869-3ee8d5121dca",
+      "task_id": "manual",
+      "time": 1770969816,
+      "status": "failed",
+      "error": "SMTP configuration not found"
+    },
+    {
+      "id": "51ba9209-9019-49df-bb73-47a67a503e74",
+      "task_id": "manual",
+      "time": 1770969877,
+      "status": "failed",
+      "error": "SMTP configuration not found"
+    },
+    {
+      "id": "7129c205-a52b-4025-97aa-3aa86054ac3b",
+      "task_id": "manual",
+      "time": 1770969979,
+      "status": "failed",
+      "error": "SMTP configuration not found"
+    },
+    {
+      "id": "a6a65381-1786-4acb-8b81-bdfb2af5bf57",
+      "task_id": "manual",
+      "time": 1770971374,
+      "status": "success",
+      "error": null
+    },
+    {
+      "id": "8b6d401f-c94b-413c-9345-039b2312e645",
+      "task_id": "manual",
+      "time": 1770971563,
+      "status": "success",
+      "error": null
+    }
+  ]
+}
