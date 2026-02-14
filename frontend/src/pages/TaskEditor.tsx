@@ -77,11 +77,9 @@ export default function TaskEditor() {
       );
       scheduleData.seconds = totalSeconds;
     } else if (scheduleData.type === 'weekly') {
-      // 确保 days 是数组
       if (!Array.isArray(scheduleData.days)) {
         scheduleData.days = [];
       }
-      // 移除不需要的字段
       delete scheduleData.seconds;
       delete scheduleData.hours;
       delete scheduleData.minutes;
@@ -135,14 +133,14 @@ export default function TaskEditor() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center gap-4">
-          <button onClick={() => navigate(-1)} className="text-gray-500 hover:text-gray-700">
+          <button onClick={() => navigate(-1)} className="text-gray-500 hover:text-secondary">
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
             </svg>
           </button>
-          <h1 className="text-lg font-semibold text-gray-900">
+          <h1 className="text-lg font-semibold text-primary">
             {isNew ? '新建任务' : '编辑任务'}
           </h1>
         </div>
@@ -151,7 +149,7 @@ export default function TaskEditor() {
       <main className="max-w-4xl mx-auto px-4 py-4 page-enter space-y-6">
         <div className="card p-6 space-y-4">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">任务名称</label>
+            <label className="block text-sm font-medium text-secondary mb-1">任务名称</label>
             <input
               type="text"
               value={task.name || ''}
@@ -163,7 +161,7 @@ export default function TaskEditor() {
 
           {isUserInputMode && (
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">发件账号</label>
+              <label className="block text-sm font-medium text-secondary mb-1">发件账号</label>
               <select
                 value={task.account_id || ''}
                 onChange={(e) => setTask({ ...task, account_id: e.target.value || null })}
@@ -178,7 +176,7 @@ export default function TaskEditor() {
           )}
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">收件人 (逗号分隔)</label>
+            <label className="block text-sm font-medium text-secondary mb-1">收件人 (逗号分隔)</label>
             <input
               type="text"
               value={toInput}
@@ -189,7 +187,7 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">抄送 (可选)</label>
+            <label className="block text-sm font-medium text-secondary mb-1">抄送 (可选)</label>
             <input
               type="text"
               value={ccInput}
@@ -200,7 +198,7 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">密送 (可选)</label>
+            <label className="block text-sm font-medium text-secondary mb-1">密送 (可选)</label>
             <input
               type="text"
               value={bccInput}
@@ -211,7 +209,7 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">邮件主题</label>
+            <label className="block text-sm font-medium text-secondary mb-1">邮件主题</label>
             <input
               type="text"
               value={task.subject || ''}
@@ -222,31 +220,31 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">正文类型</label>
+            <label className="block text-sm font-medium text-secondary mb-1">正文类型</label>
             <div className="flex gap-4">
               <label className="flex items-center gap-2">
                 <input
                   type="radio"
                   checked={task.body_type === 'plain'}
                   onChange={() => setTask({ ...task, body_type: 'plain' })}
-                  className="text-pink-500"
+                  style={{ accentColor: 'var(--primary)' }}
                 />
-                <span className="text-sm text-gray-700">纯文本</span>
+                <span className="text-sm text-secondary">纯文本</span>
               </label>
               <label className="flex items-center gap-2">
                 <input
                   type="radio"
                   checked={task.body_type === 'html'}
                   onChange={() => setTask({ ...task, body_type: 'html' })}
-                  className="text-pink-500"
+                  style={{ accentColor: 'var(--primary)' }}
                 />
-                <span className="text-sm text-gray-700">HTML</span>
+                <span className="text-sm text-secondary">HTML</span>
               </label>
             </div>
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">邮件正文</label>
+            <label className="block text-sm font-medium text-secondary mb-1">邮件正文</label>
             <textarea
               value={task.body || ''}
               onChange={(e) => setTask({ ...task, body: e.target.value })}
@@ -256,7 +254,7 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">内嵌图片</label>
+            <label className="block text-sm font-medium text-secondary mb-1">内嵌图片</label>
             <div className="space-y-2">
               {(task.inline_images || []).map((img, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-sm text-gray-600">
@@ -284,7 +282,7 @@ export default function TaskEditor() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">附件</label>
+            <label className="block text-sm font-medium text-secondary mb-1">附件</label>
             <div className="space-y-2">
               {(task.attachments || []).map((fileId, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-sm text-gray-600">
@@ -310,10 +308,10 @@ export default function TaskEditor() {
         </div>
 
         <div className="card p-6 space-y-4">
-          <h3 className="font-medium text-gray-900">定时设置</h3>
+          <h3 className="font-medium text-primary">定时设置</h3>
           
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">调度类型</label>
+            <label className="block text-sm font-medium text-secondary mb-1">调度类型</label>
             <select
               value={task.schedule?.type || 'cron'}
               onChange={(e) => setTask({
@@ -331,7 +329,7 @@ export default function TaskEditor() {
 
           {task.schedule?.type === 'cron' && (
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">Cron 表达式</label>
+              <label className="block text-sm font-medium text-secondary mb-1">Cron 表达式</label>
               <input
                 type="text"
                 value={task.schedule?.expr || ''}
@@ -349,7 +347,7 @@ export default function TaskEditor() {
           {task.schedule?.type === 'weekly' && (
             <div className="space-y-4">
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">选择星期</label>
+                <label className="block text-sm font-medium text-secondary mb-2">选择星期</label>
                 <div className="grid grid-cols-3 gap-2">
                   {[
                     { label: '周一', value: 1 },
@@ -379,7 +377,7 @@ export default function TaskEditor() {
                             schedule: { ...task.schedule!, days: currentDays },
                           });
                         }}
-                        className="rounded text-pink-500"
+                        style={{ accentColor: 'var(--primary)' }}
                       />
                       <span className="text-sm">{day.label}</span>
                     </label>
@@ -387,7 +385,7 @@ export default function TaskEditor() {
                 </div>
               </div>
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">执行时间</label>
+                <label className="block text-sm font-medium text-secondary mb-1">执行时间</label>
                 <input
                   type="time"
                   value={task.schedule?.time || '09:00'}
@@ -404,7 +402,7 @@ export default function TaskEditor() {
           {task.schedule?.type === 'interval' && (
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">天数</label>
+                <label className="block text-sm font-medium text-secondary mb-1">天数</label>
                 <input
                   type="number"
                   min="0"
@@ -417,7 +415,7 @@ export default function TaskEditor() {
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">小时</label>
+                <label className="block text-sm font-medium text-secondary mb-1">小时</label>
                 <input
                   type="number"
                   min="0"
@@ -431,7 +429,7 @@ export default function TaskEditor() {
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">分钟</label>
+                <label className="block text-sm font-medium text-secondary mb-1">分钟</label>
                 <input
                   type="number"
                   min="0"
@@ -449,7 +447,7 @@ export default function TaskEditor() {
 
           {task.schedule?.type === 'once' && (
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">执行时间</label>
+              <label className="block text-sm font-medium text-secondary mb-1">执行时间</label>
               <input
                 type="datetime-local"
                 value={task.schedule?.run_at ? new Date(task.schedule.run_at * 1000).toISOString().slice(0, 16) : ''}
@@ -463,7 +461,7 @@ export default function TaskEditor() {
           )}
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">时区</label>
+            <label className="block text-sm font-medium text-secondary mb-1">时区</label>
             <select
               value={task.schedule?.timezone || 'Asia/Shanghai'}
               onChange={(e) => setTask({

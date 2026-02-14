@@ -91,7 +91,7 @@ export default function Accounts() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -100,7 +100,7 @@ export default function Accounts() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -149,13 +149,13 @@ export default function Accounts() {
 
         {showForm && (
           <div className="card p-6 mb-4">
-            <h3 className="font-medium text-gray-900 mb-4">
+            <h3 className="font-medium text-primary mb-4">
               {editing ? '编辑账号' : '添加账号'}
             </h3>
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">账号名称</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">账号名称</label>
                   <input
                     type="text"
                     value={form.name}
@@ -166,7 +166,7 @@ export default function Accounts() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">发件人名称</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">发件人名称</label>
                   <input
                     type="text"
                     value={form.from_name}
@@ -176,7 +176,7 @@ export default function Accounts() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">SMTP 服务器</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">SMTP 服务器</label>
                   <input
                     type="text"
                     value={form.smtp_host}
@@ -186,7 +186,7 @@ export default function Accounts() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">端口</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">端口</label>
                   <input
                     type="number"
                     value={form.smtp_port}
@@ -195,7 +195,7 @@ export default function Accounts() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">邮箱地址</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">邮箱地址</label>
                   <input
                     type="email"
                     value={form.smtp_user}
@@ -206,7 +206,7 @@ export default function Accounts() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">授权码</label>
+                  <label className="block text-sm font-medium text-secondary mb-1">授权码</label>
                   <input
                     type="password"
                     value={form.smtp_auth_code}
@@ -224,7 +224,7 @@ export default function Accounts() {
                   onChange={(e) => setForm({ ...form, smtp_ssl: e.target.checked })}
                   className="rounded text-pink-500"
                 />
-                <span className="text-sm text-gray-700">使用 SSL</span>
+                <span className="text-sm text-secondary">使用 SSL</span>
               </div>
               <div className="flex gap-3">
                 <button type="submit" className="btn-primary">
@@ -262,7 +262,7 @@ export default function Accounts() {
               <div key={account.id} className="card-hover p-4">
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1 min-w-0">
-                    <h3 className="font-medium text-gray-900">{account.name}</h3>
+                    <h3 className="font-medium text-primary">{account.name}</h3>
                     <p className="text-sm text-gray-500">{account.smtp_user}</p>
                     <p className="text-xs text-gray-400 mt-1">
                       {account.smtp_host}:{account.smtp_port} {account.smtp_ssl ? '(SSL)' : ''}

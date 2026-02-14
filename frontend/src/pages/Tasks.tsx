@@ -59,7 +59,7 @@ export default function Tasks() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -68,7 +68,7 @@ export default function Tasks() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -122,7 +122,7 @@ export default function Tasks() {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1">
                       <span className={`w-2 h-2 rounded-full ${task.enabled ? 'bg-green-400' : 'bg-gray-300'}`} />
-                      <h3 className="font-medium text-gray-900 truncate">{task.name}</h3>
+                      <h3 className="font-medium text-primary truncate">{task.name}</h3>
                     </div>
                     <p className="text-sm text-gray-500 truncate">{task.subject}</p>
                     <div className="flex items-center gap-4 mt-2 text-xs text-gray-400">

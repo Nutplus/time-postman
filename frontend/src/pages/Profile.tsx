@@ -135,7 +135,7 @@ export default function Profile() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -144,7 +144,7 @@ export default function Profile() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function Profile() {
         )}
 
         <div className="card p-6 mb-6">
-          <h2 className="text-lg font-medium text-gray-900 mb-6">个人资料</h2>
+          <h2 className="text-lg font-medium text-primary mb-6">个人资料</h2>
           
           <div className="flex items-center gap-6 mb-6">
             <div 
@@ -214,7 +214,7 @@ export default function Profile() {
 
           <div className="space-y-4">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">用户名</label>
+              <label className="block text-sm font-medium text-secondary mb-1">用户名</label>
               <input
                 type="text"
                 value={displayName}
@@ -235,11 +235,11 @@ export default function Profile() {
         </div>
 
         <div className="card p-6">
-          <h2 className="text-lg font-medium text-gray-900 mb-6">修改密码</h2>
+          <h2 className="text-lg font-medium text-primary mb-6">修改密码</h2>
           
           <div className="space-y-4">
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">当前密码</label>
+              <label className="block text-sm font-medium text-secondary mb-1">当前密码</label>
               <input
                 type="password"
                 value={currentPassword}
@@ -250,7 +250,7 @@ export default function Profile() {
             </div>
             
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">新密码</label>
+              <label className="block text-sm font-medium text-secondary mb-1">新密码</label>
               <input
                 type="password"
                 value={newPassword}
@@ -261,7 +261,7 @@ export default function Profile() {
             </div>
             
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">确认新密码</label>
+              <label className="block text-sm font-medium text-secondary mb-1">确认新密码</label>
               <input
                 type="password"
                 value={confirmPassword}

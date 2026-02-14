@@ -42,9 +42,8 @@ export function ThemeToggle() {
   return (
     <button
       onClick={cycleTheme}
-      className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-all"
+      className="flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium transition-all"
       style={{ 
-        background: 'var(--primary-light)', 
         color: 'var(--text-primary)',
       }}
       title={`当前: ${getLabel()}模式`}

@@ -165,6 +165,266 @@ def init_default_template():
 </div>
 </div>""",
                     "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_sunset",
+                    "name": "日落橙霞风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: #ffffff; border-radius: 12px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌅</div>
+<h1 style="color: #2d3436; font-size: 26px; font-weight: 700; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #e17055; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #2d3436; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #fdcb6e; font-size: 12px; margin: 0;">☀️ 每一天都是新的开始</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_aurora",
+                    "name": "极光紫韵风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 50%, #fd79a8 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: rgba(255,255,255,0.95); border-radius: 16px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<h1 style="color: #2d3436; font-size: 26px; font-weight: 700; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #6c5ce7; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #2d3436; font-size: 15px; line-height: 1.8; white-space: pre-wrap; background: linear-gradient(135deg, rgba(162,155,254,0.1) 0%, rgba(253,121,168,0.1) 100%); padding: 20px; border-radius: 12px;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #a29bfe; font-size: 12px; margin: 0;">✨ 追逐梦想，如极光般绚烂</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_forest",
+                    "name": "森林绿野风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(180deg, #134e5e 0%, #71b280 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: rgba(255,255,255,0.95); border-radius: 12px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌲</div>
+<h1 style="color: #1e3a2b; font-size: 26px; font-weight: 700; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #2d7a4d; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #1e3a2b; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #71b280; font-size: 12px; margin: 0;">🍃 在知识的森林中探索</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_starry",
+                    "name": "星空夜幕风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: rgba(255,255,255,0.95); border-radius: 12px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌟</div>
+<h1 style="color: #1a1a2e; font-size: 26px; font-weight: 700; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #6c5ce7; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #1a1a2e; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #a29bfe; font-size: 12px; margin: 0;">⭐ 每一颗星都是一个梦想</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_sakura",
+                    "name": "樱花粉韵风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: #ffffff; border-radius: 12px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌸</div>
+<h1 style="color: #4a4a4a; font-size: 26px; font-weight: 600; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #e8a598; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #4a4a4a; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #f8a5a0; font-size: 12px; margin: 0;">🌸 花开有时，学习无止</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_tech",
+                    "name": "科技未来风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: 'SF Mono', 'Consolas', monospace; max-width: 600px; margin: 0 auto; background: #0d1117; padding: 40px 20px; border-radius: 16px; border: 1px solid #30363d;">
+<div style="background: #161b22; border-radius: 12px; padding: 32px; border: 1px solid #30363d;">
+<div style="margin-bottom: 24px;">
+<span style="background: #238636; color: #ffffff; padding: 4px 12px; border-radius: 16px; font-size: 12px;">#date# #weekday#</span>
+</div>
+<h1 style="color: #58a6ff; font-size: 24px; font-weight: 600; margin: 0 0 24px 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">#title#</h1>
+<div style="color: #c9d1d9; font-size: 14px; line-height: 1.8; white-space: pre-wrap; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">#content#</div>
+<div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #30363d;">
+<p style="color: #8b949e; font-size: 11px; margin: 0;">⚡ Powered by Time Postman</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_newspaper",
+                    "name": "报纸新闻风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: 'Times New Roman', 'SimSun', serif; max-width: 600px; margin: 0 auto; background: #f5f5dc; padding: 40px 20px;">
+<div style="background: #ffffff; padding: 32px; border: 2px solid #333;">
+<div style="text-align: center; border-bottom: 3px double #333; padding-bottom: 16px; margin-bottom: 24px;">
+<p style="color: #666; font-size: 12px; margin: 0 0 8px 0; letter-spacing: 4px;">每日通讯 DAILY NEWS</p>
+<h1 style="color: #000; font-size: 32px; font-weight: 900; margin: 0; text-transform: uppercase;">#title#</h1>
+<p style="color: #666; font-size: 11px; margin: 8px 0 0 0;">#date# #weekday# · 第1版</p>
+</div>
+<div style="color: #333; font-size: 15px; line-height: 1.9; white-space: pre-wrap; text-align: justify;">#content#</div>
+<div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #ccc; text-align: center;">
+<p style="color: #999; font-size: 10px; margin: 0;">© 时序邮递员 Time Postman</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_gradient",
+                    "name": "渐变彩虹风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #f093fb 0%, #f5576c 25%, #4facfe 50%, #00f2fe 75%, #43e97b 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: rgba(255,255,255,0.95); border-radius: 16px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌈</div>
+<h1 style="color: #2d3436; font-size: 26px; font-weight: 700; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #636e72; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #2d3436; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #74b9ff; font-size: 12px; margin: 0;">🎨 生活如彩虹般多彩</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_minimalist",
+                    "name": "极简白纸风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: #ffffff; padding: 60px 40px;">
+<div style="border-left: 3px solid #000; padding-left: 24px;">
+<p style="color: #999; font-size: 12px; margin: 0 0 12px 0; text-transform: uppercase; letter-spacing: 2px;">#date# #weekday#</p>
+<h1 style="color: #000; font-size: 32px; font-weight: 300; margin: 0 0 32px 0; line-height: 1.2;">#title#</h1>
+<div style="color: #333; font-size: 16px; line-height: 1.9; white-space: pre-wrap;">#content#</div>
+</div>
+<div style="margin-top: 48px; text-align: right;">
+<p style="color: #ccc; font-size: 11px; margin: 0;">— Time Postman</p>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_warm",
+                    "name": "温馨咖啡风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #d4a574 0%, #c4956a 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: #fff8f0; border-radius: 12px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">☕</div>
+<h1 style="color: #5d4037; font-size: 26px; font-weight: 600; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #8d6e63; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #4e342e; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #a1887f; font-size: 12px; margin: 0;">🍵 静心阅读，品味知识</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_ice",
+                    "name": "冰雪蓝晶风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, #e0f7fa 0%, #80deea 50%, #4dd0e1 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: rgba(255,255,255,0.9); border-radius: 12px; padding: 32px;">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">❄️</div>
+<h1 style="color: #006064; font-size: 26px; font-weight: 600; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #0097a7; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #004d40; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #26c6da; font-size: 12px; margin: 0;">💎 清晰思考，冷静前行</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_lavender",
+                    "name": "薰衣草紫风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(180deg, #e6e6fa 0%, #d8bfd8 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: #ffffff; border-radius: 12px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">💜</div>
+<h1 style="color: #4a4a6a; font-size: 26px; font-weight: 600; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #9370db; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #4a4a6a; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #ba55d3; font-size: 12px; margin: 0;">🌸 优雅从容，静待花开</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_dark",
+                    "name": "暗夜深邃风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: #1a1a2e; padding: 40px 20px; border-radius: 16px;">
+<div style="background: #16213e; border-radius: 12px; padding: 32px; border: 1px solid #0f3460;">
+<div style="margin-bottom: 24px;">
+<span style="background: #e94560; color: #ffffff; padding: 4px 12px; border-radius: 16px; font-size: 12px;">#date# #weekday#</span>
+</div>
+<h1 style="color: #eaeaea; font-size: 26px; font-weight: 600; margin: 0 0 24px 0;">#title#</h1>
+<div style="color: #b8b8b8; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #0f3460;">
+<p style="color: #533483; font-size: 11px; margin: 0;">🌙 深夜思考，静心学习</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
+                },
+                {
+                    "id": "tpl_spring",
+                    "name": "春日暖阳风格",
+                    "subject_tpl": "",
+                    "html_tpl": """<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; background: linear-gradient(180deg, #fff9c4 0%, #fff59d 100%); padding: 40px 20px; border-radius: 16px;">
+<div style="background: #ffffff; border-radius: 12px; padding: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+<div style="text-align: center; margin-bottom: 24px;">
+<div style="font-size: 48px; margin-bottom: 8px;">🌻</div>
+<h1 style="color: #f57f17; font-size: 26px; font-weight: 600; margin: 0 0 8px 0;">#title#</h1>
+<p style="color: #fbc02d; font-size: 14px; margin: 0;">#date# #weekday#</p>
+</div>
+<div style="color: #5d4037; font-size: 15px; line-height: 1.8; white-space: pre-wrap;">#content#</div>
+<div style="margin-top: 24px; text-align: center;">
+<p style="color: #ffca28; font-size: 12px; margin: 0;">☀️ 春暖花开，万物复苏</p>
+</div>
+</div>
+</div>""",
+                    "updated_at": int(time.time())
                 }
             ]
             _write_json("templates.json", data)

@@ -61,7 +61,7 @@ export default function Queue() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -70,7 +70,7 @@ export default function Queue() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function Queue() {
                       {getStatusBadge(item.status)}
                       <span className="text-sm text-gray-500">{formatTime(item.send_at)}</span>
                     </div>
-                    <h3 className="font-medium text-gray-900">{item.vars?.title || '无标题'}</h3>
+                    <h3 className="font-medium text-primary">{item.vars?.title || '无标题'}</h3>
                     <p className="text-sm text-gray-500 truncate">
                       收件人: {item.to.join(', ')}
                     </p>

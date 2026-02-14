@@ -33,15 +33,15 @@ export default function Runs() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center gap-4">
-          <button onClick={() => navigate(-1)} className="text-gray-500 hover:text-gray-700">
+          <button onClick={() => navigate(-1)} className="text-gray-500 hover:text-secondary">
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
             </svg>
           </button>
           <div>
-            <h1 className="text-lg font-semibold text-gray-900">执行记录</h1>
+            <h1 className="text-lg font-semibold text-primary">执行记录</h1>
             {task && <p className="text-sm text-gray-500">{task.name}</p>}
           </div>
         </div>

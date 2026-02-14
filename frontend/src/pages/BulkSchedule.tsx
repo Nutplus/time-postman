@@ -377,7 +377,7 @@ export default function BulkSchedule() {
                     key={dayIdx}
                     className={`
                       w-8 h-8 flex items-center justify-center text-xs rounded-lg transition-all cursor-pointer relative
-                      ${!isCurrentMonth ? 'text-gray-200' : isWeekend ? 'text-gray-500' : 'text-gray-700'}
+                      ${!isCurrentMonth ? 'text-gray-200' : isWeekend ? 'text-gray-500' : 'text-secondary'}
                       ${isActive ? 'text-white font-bold shadow-md' : ''}
                       ${isSelected && !isActive ? 'text-gray-800 font-medium' : ''}
                       ${!isSelected && !isActive && isCurrentMonth ? 'hover:bg-gray-100 hover:text-gray-600' : ''}
@@ -391,9 +391,6 @@ export default function BulkSchedule() {
                     title={isSelected ? '左键编辑，右键删除' : '点击添加'}
                   >
                     {date.getDate()}
-                    {isSelected && (
-                      <span className="absolute -top-1 -right-1 w-2 h-2 bg-white rounded-full"></span>
-                    )}
                   </div>
                 );
               })}
@@ -481,7 +478,7 @@ export default function BulkSchedule() {
           <div className="flex items-center gap-2 mb-2">
             <span 
               className="px-2 py-1 rounded-lg text-sm font-medium"
-              style={{ background: isActive ? 'var(--primary-dark)' : 'var(--primary-light)', color: 'var(--text-primary)' }}
+              style={{ background: isActive ? 'var(--primary-dark)' : 'var(--primary)', color: 'var(--text-primary)' }}
             >
               {block.dayLabel}
             </span>
@@ -501,7 +498,7 @@ export default function BulkSchedule() {
               </span>
             )}
           </div>
-          <div className="text-sm font-medium text-gray-900 mb-1">{subject}</div>
+          <div className="text-sm font-medium text-primary mb-1">{subject}</div>
           <div 
             className="text-sm text-gray-600 prose prose-sm max-w-none overflow-hidden"
             dangerouslySetInnerHTML={{ __html: html }}
@@ -520,7 +517,7 @@ export default function BulkSchedule() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -529,7 +526,7 @@ export default function BulkSchedule() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -558,14 +555,14 @@ export default function BulkSchedule() {
 
         {result ? (
           <div className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4">排期成功</h3>
+            <h3 className="text-lg font-medium text-primary mb-4">排期成功</h3>
             <p className="text-gray-600 mb-4">已创建 {result.count} 条发送任务</p>
             <div className="space-y-2 max-h-60 overflow-y-auto">
               {result.items.map((item, idx) => (
                 <div key={item.id} className="flex items-center gap-2 text-sm">
                   <span className="text-gray-400">{idx + 1}.</span>
                   <span className="text-gray-600">{item.send_at}</span>
-                  <span className="text-gray-900">{item.title}</span>
+                  <span className="text-primary">{item.title}</span>
                 </div>
               ))}
             </div>
@@ -578,10 +575,10 @@ export default function BulkSchedule() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="space-y-4 lg:max-h-[calc(100vh-150px)] lg:overflow-y-auto lg:pr-2">
               <div className="card p-6 space-y-4">
-                <h3 className="font-medium text-gray-900">基本设置</h3>
+                <h3 className="font-medium text-primary">基本设置</h3>
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">开始日期</label>
+                    <label className="block text-sm font-medium text-secondary mb-1">开始日期</label>
                     <input
                       type="date"
                       value={form.start_date}
@@ -590,7 +587,7 @@ export default function BulkSchedule() {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">发送时间</label>
+                    <label className="block text-sm font-medium text-secondary mb-1">发送时间</label>
                     <input
                       type="time"
                       value={form.send_time}
@@ -599,7 +596,7 @@ export default function BulkSchedule() {
                     />
                   </div>
                   <div className="col-span-2">
-                    <label className="block text-sm font-medium text-gray-700 mb-1">收件人</label>
+                    <label className="block text-sm font-medium text-secondary mb-1">收件人</label>
                     <input
                       type="text"
                       value={form.to}
@@ -609,7 +606,7 @@ export default function BulkSchedule() {
                     />
                   </div>
                   <div className="col-span-2">
-                    <label className="block text-sm font-medium text-gray-700 mb-1">默认模板</label>
+                    <label className="block text-sm font-medium text-secondary mb-1">默认模板</label>
                     <select
                       value={form.template_id}
                       onChange={(e) => setForm({ ...form, template_id: e.target.value })}
@@ -630,7 +627,7 @@ export default function BulkSchedule() {
                         className="rounded"
                         style={{ accentColor: 'var(--primary)' }}
                       />
-                      <span className="text-sm text-gray-700">🎲 使用随机模板（每天不同风格）</span>
+                      <span className="text-sm text-secondary">🎲 使用随机模板（每天不同风格）</span>
                     </label>
                   </div>
                 </div>
@@ -639,7 +636,7 @@ export default function BulkSchedule() {
               {renderCalendar()}
 
               <div className="card p-4">
-                <h3 className="font-medium text-gray-900 mb-3">快速添加</h3>
+                <h3 className="font-medium text-primary mb-3">快速添加</h3>
                 <div className="flex flex-wrap gap-2">
                   {Object.entries(DAY_MAP).map(([key, info]) => (
                     <button
@@ -770,7 +767,7 @@ export default function BulkSchedule() {
             </div>
 
             <div>
-              <h3 className="font-medium text-gray-900 mb-3">实时预览</h3>
+              <h3 className="font-medium text-primary mb-3">实时预览</h3>
               <div className="lg:max-h-[calc(100vh-150px)] lg:overflow-y-auto lg:pr-2">
                 {renderPreview()}
               </div>

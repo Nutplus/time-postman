@@ -101,7 +101,7 @@ export default function SendEmail() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -110,7 +110,7 @@ export default function SendEmail() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
               <p className="text-xs text-gray-400">Time Postman</p>
             </div>
           </div>
@@ -139,7 +139,7 @@ export default function SendEmail() {
         <div className="card p-6 space-y-4">
           {isUserInputMode && (
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">发件账号</label>
+              <label className="block text-sm font-medium text-secondary mb-1">发件账号</label>
               <select
                 value={form.account_id}
                 onChange={(e) => setForm({ ...form, account_id: e.target.value })}
@@ -154,7 +154,7 @@ export default function SendEmail() {
           )}
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">收件人</label>
+            <label className="block text-sm font-medium text-secondary mb-1">收件人</label>
             <input
               type="text"
               value={form.to}
@@ -165,7 +165,7 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">抄送</label>
+            <label className="block text-sm font-medium text-secondary mb-1">抄送</label>
             <input
               type="text"
               value={form.cc}
@@ -176,7 +176,7 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">密送</label>
+            <label className="block text-sm font-medium text-secondary mb-1">密送</label>
             <input
               type="text"
               value={form.bcc}
@@ -187,7 +187,7 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">邮件主题</label>
+            <label className="block text-sm font-medium text-secondary mb-1">邮件主题</label>
             <input
               type="text"
               value={form.subject}
@@ -198,31 +198,31 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">正文类型</label>
+            <label className="block text-sm font-medium text-secondary mb-1">正文类型</label>
             <div className="flex gap-4">
               <label className="flex items-center gap-2">
                 <input
                   type="radio"
                   checked={form.body_type === 'plain'}
                   onChange={() => setForm({ ...form, body_type: 'plain' })}
-                  className="text-pink-500"
+                  style={{ accentColor: 'var(--primary)' }}
                 />
-                <span className="text-sm text-gray-700">纯文本</span>
+                <span className="text-sm text-secondary">纯文本</span>
               </label>
               <label className="flex items-center gap-2">
                 <input
                   type="radio"
                   checked={form.body_type === 'html'}
                   onChange={() => setForm({ ...form, body_type: 'html' })}
-                  className="text-pink-500"
+                  style={{ accentColor: 'var(--primary)' }}
                 />
-                <span className="text-sm text-gray-700">HTML</span>
+                <span className="text-sm text-secondary">HTML</span>
               </label>
             </div>
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">邮件正文</label>
+            <label className="block text-sm font-medium text-secondary mb-1">邮件正文</label>
             <textarea
               value={form.body}
               onChange={(e) => setForm({ ...form, body: e.target.value })}
@@ -232,7 +232,7 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">内嵌图片</label>
+            <label className="block text-sm font-medium text-secondary mb-1">内嵌图片</label>
             <div className="space-y-2">
               {form.inline_images.map((img, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-sm text-gray-600">
@@ -261,7 +261,7 @@ export default function SendEmail() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">附件</label>
+            <label className="block text-sm font-medium text-secondary mb-1">附件</label>
             <div className="space-y-2">
               {form.attachments.map((fileId, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-sm text-gray-600">

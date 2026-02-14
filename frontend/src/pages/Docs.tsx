@@ -9,7 +9,7 @@ export default function Docs() {
 
   return (
     <div className="min-h-screen app-bg">
-      <header className="glass sticky top-0 z-10" style={{ borderBottom: '1px solid rgba(237, 232, 197, 0.30)' }}>
+      <header className="glass-header sticky top-0 z-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="logo-icon">
@@ -18,14 +18,14 @@ export default function Docs() {
               </svg>
             </div>
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">时序邮递员</h1>
-              <p className="text-xs text-gray-400">Time Postman</p>
+              <h1 className="text-lg font-semibold text-primary">时序邮递员</h1>
+              <p className="text-xs text-muted">Time Postman</p>
             </div>
           </div>
           <div className="flex items-center gap-3">
             <ThemeToggle />
-            <span className="text-sm text-gray-500">{username}</span>
-            <button onClick={logout} className="text-sm text-gray-400 hover:text-gray-600">
+            <span className="text-sm text-secondary">{username}</span>
+            <button onClick={logout} className="text-sm text-muted hover:text-primary">
               退出
             </button>
           </div>
@@ -46,11 +46,11 @@ export default function Docs() {
       <main className="max-w-4xl mx-auto px-4 py-6 page-enter">
         <div className="space-y-6">
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>1</span>
               邮箱账号配置
             </h3>
-            <div className="space-y-3 text-gray-600">
+            <div className="space-y-3 text-secondary">
               <p>在使用系统发送邮件之前，需要先配置邮箱账号：</p>
               <ol className="list-decimal list-inside space-y-2 ml-4">
                 <li>点击导航栏的「邮箱账号」进入账号管理页面</li>
@@ -72,11 +72,11 @@ export default function Docs() {
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>2</span>
               循环任务
             </h3>
-            <div className="space-y-3 text-gray-600">
+            <div className="space-y-3 text-secondary">
               <p>循环任务用于创建定期发送的邮件任务：</p>
               <ol className="list-decimal list-inside space-y-2 ml-4">
                 <li>点击「新建任务」创建新任务</li>
@@ -101,11 +101,11 @@ export default function Docs() {
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>3</span>
               批量排期
             </h3>
-            <div className="space-y-3 text-gray-600">
+            <div className="space-y-3 text-secondary">
               <p>批量排期功能可以一次性安排多天的邮件发送：</p>
               <ol className="list-decimal list-inside space-y-2 ml-4">
                 <li>在日历上点击日期添加任务块</li>
@@ -121,11 +121,11 @@ export default function Docs() {
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>4</span>
               模板管理
             </h3>
-            <div className="space-y-3 text-gray-600">
+            <div className="space-y-3 text-secondary">
               <p>系统提供多种精美邮件模板：</p>
               <ul className="list-disc list-inside ml-4 space-y-1">
                 <li><strong>Apple 简约风格</strong>：居中标题、简洁分割线</li>
@@ -136,18 +136,18 @@ export default function Docs() {
                 <li><strong>国风山水风格</strong>：古朴米色、传统书法</li>
               </ul>
               <p className="mt-3">模板支持以下变量：</p>
-              <div className="bg-gray-50 p-3 rounded-lg font-mono text-sm">
+              <div className="p-3 rounded-lg font-mono text-sm" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>
                 #date# #weekday# #title# #content#
               </div>
             </div>
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>5</span>
               发送队列
             </h3>
-            <div className="space-y-3 text-gray-600">
+            <div className="space-y-3 text-secondary">
               <p>发送队列显示所有待发送和已发送的邮件：</p>
               <ul className="list-disc list-inside ml-4 space-y-1">
                 <li><strong>待发送</strong>：等待发送的邮件</li>
@@ -160,36 +160,36 @@ export default function Docs() {
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>6</span>
               常见问题
             </h3>
-            <div className="space-y-4 text-gray-600">
+            <div className="space-y-4 text-secondary">
               <div>
-                <p className="font-medium text-gray-900">Q: 如何获取QQ邮箱授权码？</p>
+                <p className="font-medium text-primary">Q: 如何获取QQ邮箱授权码？</p>
                 <p className="mt-1 ml-4">登录 mail.qq.com → 设置 → 账户 → 开启SMTP服务 → 生成授权码</p>
               </div>
               <div>
-                <p className="font-medium text-gray-900">Q: 邮件发送失败怎么办？</p>
+                <p className="font-medium text-primary">Q: 邮件发送失败怎么办？</p>
                 <p className="mt-1 ml-4">检查邮箱账号配置是否正确，确认授权码有效，查看发送队列中的错误信息。</p>
               </div>
               <div>
-                <p className="font-medium text-gray-900">Q: 如何修改已创建的任务？</p>
+                <p className="font-medium text-primary">Q: 如何修改已创建的任务？</p>
                 <p className="mt-1 ml-4">在任务列表中点击「编辑」按钮，修改后保存即可。</p>
               </div>
               <div>
-                <p className="font-medium text-gray-900">Q: 批量排期和循环任务有什么区别？</p>
+                <p className="font-medium text-primary">Q: 批量排期和循环任务有什么区别？</p>
                 <p className="mt-1 ml-4">批量排期适合一次性安排多天不同的邮件内容；循环任务适合定期发送相同内容的邮件。</p>
               </div>
             </div>
           </section>
 
           <section className="card p-6">
-            <h3 className="text-lg font-medium text-gray-900 mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-medium text-primary mb-4 flex items-center gap-2">
               <span className="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold" style={{ background: 'var(--primary-light)', color: 'var(--text-primary)' }}>7</span>
               关于
             </h3>
-            <div className="space-y-4 text-gray-600">
+            <div className="space-y-4 text-secondary">
               <div className="flex items-center gap-4">
                 <div className="logo-icon">
                   <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -197,32 +197,32 @@ export default function Docs() {
                   </svg>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900">时序邮递员</h4>
-                  <p className="text-sm text-gray-500">Time Postman</p>
+                  <h4 className="font-semibold text-primary">时序邮递员</h4>
+                  <p className="text-sm text-muted">Time Postman</p>
                 </div>
               </div>
               
               <div className="grid grid-cols-2 gap-4 text-sm">
                 <div>
-                  <span className="text-gray-500">版本号</span>
-                  <p className="font-medium text-gray-900">v1.0.0</p>
+                  <span className="text-muted">版本号</span>
+                  <p className="font-medium text-primary">v1.0.0</p>
                 </div>
                 <div>
-                  <span className="text-gray-500">作者</span>
-                  <p className="font-medium text-gray-900">坚果</p>
+                  <span className="text-muted">作者</span>
+                  <p className="font-medium text-primary">坚果</p>
                 </div>
                 <div>
-                  <span className="text-gray-500">前端技术</span>
-                  <p className="font-medium text-gray-900">React + TypeScript + Tailwind CSS</p>
+                  <span className="text-muted">前端技术</span>
+                  <p className="font-medium text-primary">React + TypeScript + Tailwind CSS</p>
                 </div>
                 <div>
-                  <span className="text-gray-500">后端技术</span>
-                  <p className="font-medium text-gray-900">Python + FastAPI</p>
+                  <span className="text-muted">后端技术</span>
+                  <p className="font-medium text-primary">Python + FastAPI</p>
                 </div>
               </div>
               
-              <div className="pt-4 border-t border-gray-200">
-                <p className="text-sm text-gray-500">
+              <div className="pt-4" style={{ borderTop: '1px solid var(--stroke)' }}>
+                <p className="text-sm text-muted">
                   一款简洁优雅的邮件定时发送管理系统，支持循环任务、批量排期、模板管理等功能。
                 </p>
               </div>
